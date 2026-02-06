@@ -98,7 +98,7 @@ See the [LICENSE](https://github.com/EldrexDelosReyesBula/TriLan-Csharp/blob/mai
 | Metric | Status |
 |--------|--------|
 | **Version** | v1.0.0 (Alpha) |
-| **Last Updated** | $(Get-Date -Format "MMMM dd, yyyy") |
+| **Last Updated** | February 6, 2026 |
 | **Active Development** | ✅ Yes |
 | **Open Issues** | [View Issues](https://github.com/EldrexDelosReyesBula/TriLan-Csharp/issues) |
 | **Open PRs** | [View PRs](https://github.com/EldrexDelosReyesBula/TriLan-Csharp/pulls) |
