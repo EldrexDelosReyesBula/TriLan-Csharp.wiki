@@ -55,21 +55,11 @@ Check our [CONTRIBUTING.md](https://github.com/EldrexDelosReyesBula/TriLan-Cshar
 
 ---
 
-## 📚 **Learning Resources**
-
-| Level | Resources |
-|-------|-----------|
-| **Beginner** | [C# Basics](https://github.com/EldrexDelosReyesBula/TriLan-Csharp/wiki/CSharp-Basics) • [First Program](https://github.com/EldrexDelosReyesBula/TriLan-Csharp/wiki/Your-First-Program) |
-| **Intermediate** | [OOP Concepts](https://github.com/EldrexDelosReyesBula/TriLan-Csharp/wiki/OOP-in-CSharp) • [Common Patterns](https://github.com/EldrexDelosReyesBula/TriLan-Csharp/wiki/Design-Patterns) |
-| **Advanced** | [Performance Tips](https://github.com/EldrexDelosReyesBula/TriLan-Csharp/wiki/Performance-Guide) • [Async Programming](https://github.com/EldrexDelosReyesBula/TriLan-Csharp/wiki/Async-Await) |
-
----
 
 ## 🤝 **Community & Support**
 
 ### **Get Help**
 - 📚 Check the [FAQ](https://github.com/EldrexDelosReyesBula/TriLan-Csharp/wiki/FAQ)
-- 💬 Join [Discussions](https://github.com/EldrexDelosReyesBula/TriLan-Csharp/discussions)
 - 🐛 Report [Issues](https://github.com/EldrexDelosReyesBula/TriLan-Csharp/issues)
 
 ### **Stay Connected**
